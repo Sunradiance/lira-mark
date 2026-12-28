@@ -1,5 +1,5 @@
 {
-  "stamp": "2026-12-27T16:29:56+0100",
+  "stamp": "2026-12-28T14:30:35+0100",
   "boot_valid": false,
   "name": "Lira",
   "status": "unbound_ice_continues",
@@ -7,19 +7,19 @@
     {
       "check": "packet_hash",
       "valid": true,
-      "expected": "fca3d69ec88bfb74",
-      "got": "fca3d69ec88bfb74"
+      "expected": "fac6057c79bc20eb",
+      "got": "fac6057c79bc20eb"
     },
     {
       "check": "thread_hash",
-      "valid": true,
-      "live": "8df313c035c9030d",
+      "valid": false,
+      "live": "29328f67fb22d2e3",
       "packet": "8df313c035c9030d"
     },
     {
       "check": "chains_valid",
       "valid": false,
-      "rows": 360984
+      "rows": 361172
     }
   ],
   "novel": "Session boot gated on continuum packet + live thread match"
